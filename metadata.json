@@ -1,0 +1,5 @@
+{
+  "name": "Turbo Drift: Offline Racer",
+  "description": "A high-speed, top-down 2D racing game designed for offline play. Dodge traffic, collect boosts, and set high scores.",
+  "requestFramePermissions": []
+}
